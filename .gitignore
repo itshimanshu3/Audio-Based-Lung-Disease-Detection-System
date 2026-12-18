@@ -1,0 +1,14 @@
+# data and cached features
+*.wav
+*.npz
+asthma_data/
+
+# secrets
+.env
+kaggle.json
+access_token
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
